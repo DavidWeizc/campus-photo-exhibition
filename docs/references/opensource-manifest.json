@@ -1,0 +1,21 @@
+{
+  "uiverseGalaxy": {
+    "repo": "https://github.com/uiverse-io/galaxy",
+    "license": "MIT",
+    "buttonComponent": {
+      "name": "0x-Sarthak_hungry-penguin-30.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/main/Buttons/0x-Sarthak_hungry-penguin-30.html",
+      "localCopy": "docs/references/uiverse-button-0x-Sarthak.html"
+    },
+    "checkboxComponent": {
+      "name": "3bdel3ziz-T_angry-grasshopper-50.html",
+      "url": "https://github.com/uiverse-io/galaxy/blob/main/Checkboxes/3bdel3ziz-T_angry-grasshopper-50.html",
+      "localCopy": "docs/references/uiverse-checkbox-3bdel3ziz-T_angry-grasshopper-50.html"
+    }
+  },
+  "codrops": {
+    "repo": "https://github.com/codrops/InlineHoverReveals",
+    "license": "MIT",
+    "localLicenseCopy": "docs/references/codrops-InlineHoverReveals-LICENSE.txt"
+  }
+}

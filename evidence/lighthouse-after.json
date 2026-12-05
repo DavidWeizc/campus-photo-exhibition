@@ -1,0 +1,17 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "fetchTime": "2026-12-05T06:52:21.912Z",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 92
+  },
+  "metrics": {
+    "FCP": "0.8 s",
+    "LCP": "1.8 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SpeedIndex": "1.6 s"
+  }
+}

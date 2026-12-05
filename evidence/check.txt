@@ -1,0 +1,16 @@
+
+> campus-photo-exhibition@1.0.0 check
+> node scripts/check.mjs
+
+=== 1. JavaScript 静态语法检查 (node --check) ===
+  OK  vite.config.js
+  OK  playwright.config.js
+  OK  src/main.js
+  OK  src/js/data.js
+  OK  src/js/storage.js
+  OK  src/js/gallery.js
+  OK  src/js/plan.js
+  OK  tests/exhibition.spec.js
+
+=== 2. gallery-data.json 结构与必填字段检查 ===
+  OK  共校验 8 条展品记录与对应本地图片素材，全部通过。

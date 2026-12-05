@@ -1,0 +1,90 @@
+[
+  {
+    "id": "library-dawn",
+    "category": "architecture",
+    "categoryLabel": "校园建筑",
+    "title": "晨光中的临海书阁",
+    "src": "./assets/images/library-dawn.jpg",
+    "alt": "清晨金色阳光斜照在临海大学图书馆暖石立面与玻璃幕墙上，数名学生拾级而上，左侧可见蔚蓝海湾",
+    "description": "七点的第一缕阳光掠过临海图书馆南侧石阶，暖色石柱映出清透的晨空，远处的海面与早读学子的脚步静静相逢。",
+    "location": "主校区临海图书馆南广场",
+    "takenAt": "春 · 07:15"
+  },
+  {
+    "id": "brick-arcade",
+    "category": "architecture",
+    "categoryLabel": "校园建筑",
+    "title": "黑白长廊的光影几何",
+    "src": "./assets/images/brick-arcade.jpg",
+    "alt": "黑白影调下的校园教学楼连绵拱廊，斜射阳光在长廊地面切出明暗交错的几何光带，两位学生并肩走来",
+    "description": "午后斜阳穿过老教学楼高耸的拱形连廊，在黑白影调中拉出深邃透视与克制的几何明暗，记录下课间归来的身影。",
+    "location": "综合教学楼东侧连廊",
+    "takenAt": "夏 · 15:30"
+  },
+  {
+    "id": "spring-sakura-path",
+    "category": "seasons",
+    "categoryLabel": "四季风光",
+    "title": "春樱拂过林荫道",
+    "src": "./assets/images/spring-sakura-path.jpg",
+    "alt": "春季校园石板路两侧淡粉色樱花盛放成花廊，微风中花瓣飘落，一名背着双肩包的学生骑单车缓缓前行",
+    "description": "四月的海风吹开整条林荫道的樱花，细碎花瓣飘落在石板路与单车铃铛旁，把寻常通勤路酿成整个春天。",
+    "location": "西山樱花林荫道",
+    "takenAt": "春 · 09:40"
+  },
+  {
+    "id": "autumn-ginkgo-steps",
+    "category": "seasons",
+    "categoryLabel": "四季风光",
+    "title": "金秋银杏林荫道",
+    "src": "./assets/images/autumn-ginkgo-steps.jpg",
+    "alt": "深秋校园银杏大道满树金黄，阳光穿透树冠洒在人行砖道与骑行学生身上，路旁停放着一排排校园单车",
+    "description": "十月的暖阳将整条银杏大道染成透亮的金黄，漫步在铺满落叶的红砖步道上，是校园一年中最温柔的季节注脚。",
+    "location": "银杏大道与南区林荫路",
+    "takenAt": "秋 · 15:50"
+  },
+  {
+    "id": "reading-room-afternoon",
+    "category": "humanities",
+    "categoryLabel": "校园人文",
+    "title": "阅览室的暖灯长桌",
+    "src": "./assets/images/reading-room-afternoon.jpg",
+    "alt": "高挑穹顶的古典大学图书馆阅览室内，两排长木桌整齐摆放着亮起暖光的黄铜罩台灯，两侧是两层书架回廊",
+    "description": "天窗洒下的柔光与排排亮起的暖黄台灯交织在实木长桌上，跨越数十载的书香与静谧沉淀在每一寸空间里。",
+    "location": "主馆二层经典阅览室",
+    "takenAt": "秋 · 14:20"
+  },
+  {
+    "id": "sunset-track-field",
+    "category": "humanities",
+    "categoryLabel": "校园人文",
+    "title": "暮色跑道与晚风",
+    "src": "./assets/images/sunset-track-field.jpg",
+    "alt": "橘粉色晚霞笼罩的大学塑胶操场跑道与绿茵场，数名慢跑学生在夕阳余晖中沿着红色弯道奔跑",
+    "description": "晚课结束后的田径场被橘粉晚霞轻轻包裹，慢跑者的脚步与操场晚风一起，把一整天的疲惫慢慢吹散。",
+    "location": "东区标准田径场",
+    "takenAt": "夏 · 19:05"
+  },
+  {
+    "id": "harbor-morning-mist",
+    "category": "maritime",
+    "categoryLabel": "海韵记忆",
+    "title": "海面晨曦与轻舟",
+    "src": "./assets/images/harbor-morning-mist.jpg",
+    "alt": "清晨薄雾中一轮暖金朝阳跃出海面，在微澜水面上铺开金色光柱，两叶小舟剪影静静划过晨海",
+    "description": "黎明初破时立于临海高处远眺，朝阳在薄雾与波光间铺出一道金色航路，赋予了这座海滨校园独有的开阔气度。",
+    "location": "临海观景平台远眺",
+    "takenAt": "春 · 06:15"
+  },
+  {
+    "id": "blue-hour-lighthouse",
+    "category": "maritime",
+    "categoryLabel": "海韵记忆",
+    "title": "蓝调时刻的栈桥灯塔",
+    "src": "./assets/images/blue-hour-lighthouse.jpg",
+    "alt": "傍晚蓝调暮色下，挂着点点暖色小灯的木质栈桥向前延伸，尽头矗立着一座面向海湾的复古红顶灯塔",
+    "description": "日落后的蓝调二十分钟里，海堤木栈桥的暖灯次第亮起，前方的灯塔静静矗立，守望着每一次远航与晚归。",
+    "location": "海韵木栈桥与老灯塔",
+    "takenAt": "冬 · 17:35"
+  }
+]

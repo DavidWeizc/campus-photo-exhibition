@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 920" width="430" height="920" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="430" height="920" fill="#F7F6F2"/>
+  <rect x="20" y="16" width="390" height="888" rx="28" fill="#FFFFFF" stroke="#132A43" stroke-width="3"/>
+  <rect x="165" y="28" width="100" height="6" rx="3" fill="#D5D0C3"/>
+  <text x="215" y="54" text-anchor="middle" font-size="12" fill="#525E6D">手机端线框图（390px 视口 · 无横向滚动）</text>
+
+  <!-- Mobile Header -->
+  <rect x="34" y="68" width="362" height="46" rx="8" fill="#132A43"/>
+  <text x="48" y="96" font-size="14" font-weight="700" fill="#FFFFFF">山海光影摄影展</text>
+  <rect x="298" y="78" width="86" height="26" rx="13" fill="#B86B35"/>
+  <text x="341" y="95" text-anchor="middle" font-size="11" fill="#FFFFFF">清单 (0)</text>
+
+  <!-- Mobile Hero -->
+  <rect x="34" y="126" width="362" height="206" rx="10" fill="#F4F2EC" stroke="#D8D3C6"/>
+  <text x="48" y="150" font-size="11" font-weight="600" fill="#B86B35">线上策展 · 校园风光人文</text>
+  <text x="48" y="176" font-size="18" font-weight="700" fill="#132A43">重逢校园四季与人文温度</text>
+  <rect x="48" y="188" width="334" height="72" rx="8" fill="#E3DFD4"/>
+  <text x="215" y="229" text-anchor="middle" font-size="12" fill="#525E6D">[ 主视觉图 16:10 ]</text>
+  <!-- 2-column KPIs -->
+  <rect x="48" y="272" width="160" height="46" rx="8" fill="#FFFFFF" stroke="#D8D3C6"/>
+  <text x="128" y="292" text-anchor="middle" font-size="10" fill="#525E6D">展品 / 匹配</text>
+  <text x="128" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#132A43">8 / 8</text>
+  <rect x="222" y="272" width="160" height="46" rx="8" fill="#FFFFFF" stroke="#D8D3C6"/>
+  <text x="302" y="292" text-anchor="middle" font-size="10" fill="#525E6D">收藏 / 清单</text>
+  <text x="302" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#B86B35">0 / 0</text>
+
+  <!-- Mobile Filter -->
+  <rect x="34" y="344" width="362" height="122" rx="10" fill="#FFFFFF" stroke="#D8D3C6"/>
+  <rect x="48" y="358" width="334" height="34" rx="8" fill="#F7F6F2" stroke="#C9C3B4"/>
+  <text x="60" y="379" font-size="12" fill="#525E6D">搜索标题、说明或分类...</text>
+  <rect x="48" y="400" width="186" height="32" rx="8" fill="#F7F6F2" stroke="#C9C3B4"/>
+  <text x="60" y="420" font-size="12" fill="#525E6D">全部类别 ▼</text>
+  <rect x="246" y="400" width="136" height="32" rx="8" fill="#F7F6F2" stroke="#C9C3B4"/>
+  <text x="260" y="420" font-size="12" fill="#132A43">☐ 仅看收藏</text>
+  <text x="48" y="454" font-size="11" fill="#525E6D">显示 8 / 8 件</text>
+  <text x="382" y="454" text-anchor="end" font-size="11" font-weight="600" fill="#132A43">重置筛选</text>
+
+  <!-- Mobile Single Column Cards -->
+  <text x="34" y="490" font-size="13" font-weight="700" fill="#132A43">展品目录（单列流式排布）</text>
+  <rect x="34" y="502" width="362" height="214" rx="10" fill="#FFFFFF" stroke="#D8D3C6"/>
+  <rect x="48" y="514" width="334" height="124" rx="6" fill="#E6E2D8"/>
+  <text x="215" y="580" text-anchor="middle" font-size="12" fill="#525E6D">[ 作品照片 4:3 ]</text>
+  <rect x="48" y="648" width="66" height="20" rx="10" fill="#EFECE4"/>
+  <text x="81" y="662" text-anchor="middle" font-size="10" fill="#132A43">校园建筑</text>
+  <rect x="318" y="646" width="64" height="24" rx="12" fill="#F9EFE7" stroke="#B86B35"/>
+  <text x="350" y="662" text-anchor="middle" font-size="10" fill="#B86B35">☆ 收藏</text>
+  <text x="48" y="688" font-size="14" font-weight="700" fill="#132A43">晨光中的书阁</text>
+  <rect x="48" y="698" width="280" height="8" rx="4" fill="#DDD9CE"/>
+
+  <!-- Mobile Plan -->
+  <rect x="34" y="732" width="362" height="148" rx="10" fill="#FFFFFF" stroke="#D8D3C6"/>
+  <text x="48" y="758" font-size="13" font-weight="700" fill="#132A43">本次观展清单</text>
+  <text x="382" y="758" text-anchor="end" font-size="11" font-weight="600" fill="#B86B35">已加入 1 件</text>
+  <rect x="48" y="772" width="334" height="58" rx="8" fill="#F7F6F2" stroke="#D8D3C6"/>
+  <text x="62" y="796" font-size="12" font-weight="600" fill="#132A43">01 · 晨光中的书阁</text>
+  <text x="62" y="816" font-size="11" fill="#525E6D">校园建筑 · 主校区图书馆</text>
+  <rect x="316" y="786" width="54" height="28" rx="6" fill="#FFFFFF" stroke="#B42318"/>
+  <text x="343" y="804" text-anchor="middle" font-size="11" fill="#B42318">移除</text>
+  <text x="215" y="860" text-anchor="middle" font-size="11" fill="#525E6D">移除最后一项后显示空态，焦点自动移至清单标题</text>
+</svg>

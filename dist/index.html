@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="山海光影 · 校园风光人文摄影作品展：线上浏览校园建筑、四季风光、人文瞬间与海韵记忆，支持组合筛选、大图预览、本地收藏与本次观展清单。">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preload" as="image" type="image/webp" href="./assets/images/library-dawn-hero.webp" fetchpriority="high">
+  <title>山海光影 · 校园风光人文摄影作品展</title>
+  <script type="module" crossorigin src="./assets/index-BxFspBfH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BDdm3nSK.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <!-- 顶部导航地标 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="山海光影 · 校园风光人文摄影作品展首页">
+        <span class="brand-mark" aria-hidden="true">光影</span>
+        <span class="brand-text">
+          <span class="brand-title">山海光影</span>
+          <span class="brand-sub">校园风光人文摄影作品展</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#catalog-section">展品目录</a></li>
+          <li>
+            <a class="nav-link nav-plan-link" href="#plan-section">
+              <span>观展清单</span>
+              <span class="nav-badge" id="nav-plan-count" aria-live="polite">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. 展览介绍区（Hero + 轻指标） -->
+    <section class="hero-section" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="accent-eyebrow">2026 线上影像特展 · 校园风光与人文纪实</p>
+          <h1 id="hero-title" class="hero-title">在山海与四季之间，重逢校园的人文温度</h1>
+          <p class="hero-lead">
+            收录 8 幅记录临海书阁、拱廊光影、春秋林荫与暮色操场的校园纪实影像。你可以按主题组合检索、开启大图墙签细赏、收藏心仪馆藏，并规划属于本次浏览的观展路线清单。
+          </p>
+
+          <div class="hero-actions">
+            <!-- 改写自 Uiverse / Galaxy MIT 按钮 (0x-Sarthak_hungry-penguin-30.html)，局部作用域封装 -->
+            <a class="cta-pill-btn" href="#catalog-section">
+              <span class="cta-pill-btn__label">浏览全部展品</span>
+              <svg class="cta-pill-btn__icon" viewBox="0 0 13 10" width="15" height="10" aria-hidden="true">
+                <path d="M1,5 L11,5"></path>
+                <polyline points="8 1 12 5 8 9"></polyline>
+              </svg>
+            </a>
+            <a class="secondary-pill-btn" href="#plan-section">查看本次观展清单</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <figure class="hero-frame">
+            <picture>
+              <source srcset="./assets/images/library-dawn-hero.webp" type="image/webp">
+              <img
+                src="./assets/images/library-dawn-hero.jpg"
+                alt="清晨金色阳光斜照在临海大学图书馆暖石立面与玻璃幕墙上，数名学生拾级而上，左侧可见蔚蓝海湾"
+                width="800"
+                height="600"
+                fetchpriority="high"
+              >
+            </picture>
+            <figcaption class="hero-caption">
+              <span>封面展品 · 晨光中的临海书阁</span>
+              <span>主校区临海图书馆南广场</span>
+            </figcaption>
+          </figure>
+
+          <!-- 借鉴 MotionSites / Framer 轻指标卡：桌面 4 列，移动端 2 列 -->
+          <dl class="kpi-grid" aria-label="展览实时概览">
+            <div class="kpi-card">
+              <dt>馆藏作品</dt>
+              <dd id="stat-total">8</dd>
+            </div>
+            <div class="kpi-card">
+              <dt>当前匹配</dt>
+              <dd id="stat-visible">0</dd>
+            </div>
+            <div class="kpi-card kpi-card--accent">
+              <dt>个人收藏</dt>
+              <dd id="stat-favorites">0</dd>
+            </div>
+            <div class="kpi-card">
+              <dt>观展清单</dt>
+              <dd id="stat-plan">0</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 筛选区 + 展品目录区 -->
+    <section class="catalog-section" id="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">CURATED ARCHIVE</p>
+            <h2 id="catalog-heading" class="section-title">展品目录</h2>
+          </div>
+          <p class="result-counter" id="result-counter" aria-live="polite">正在准备展品目录…</p>
+        </div>
+
+        <!-- 源自 Codrops 渐进披露与无障碍降级思路：原生 details/summary 快捷键与使用说明 -->
+        <details class="guide-disclosure">
+          <summary>观展指南与键盘操作说明</summary>
+          <div class="guide-disclosure__body">
+            <ul>
+              <li><strong>组合筛选</strong>：关键词可同时匹配作品标题、描述与分类，并与类别下拉、“仅看收藏”实时叠加。</li>
+              <li><strong>键盘浏览</strong>：使用 <kbd>Tab</kbd> 移动焦点，在任意展品卡片上按 <kbd>Enter</kbd> 打开高清大图预览，按 <kbd>Esc</kbd> 关闭并自动回到原卡片。</li>
+              <li><strong>收藏与清单的区别</strong>：点击“收藏”会保存在当前浏览器的本地存储中（刷新保留）；在预览中点击“加入观展清单”仅用于本次浏览路线规划（刷新后清空）。</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- 语义化 <search> 筛选表单区 -->
+        <search class="filter-bar" aria-label="展品组合筛选">
+          <form class="filter-form" id="filter-form" novalidate>
+            <div class="filter-field filter-field--search">
+              <label for="search-input" class="field-label">关键词检索</label>
+              <input
+                type="search"
+                id="search-input"
+                name="keyword"
+                class="text-input"
+                placeholder="搜索标题、说明、地点或分类（如：银杏、灯塔、建筑）"
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="filter-field filter-field--select">
+              <label for="category-select" class="field-label">作品类别</label>
+              <select id="category-select" name="category" class="select-input">
+                <option value="all">全部类别</option>
+                <option value="architecture">校园建筑</option>
+                <option value="seasons">四季风光</option>
+                <option value="humanities">校园人文</option>
+                <option value="maritime">海韵记忆</option>
+              </select>
+            </div>
+
+            <!-- 改写自 Uiverse / Galaxy MIT 拨动开关 (AIVIIID_spicy-horse-27.html)，补齐键盘焦点反馈 -->
+            <div class="filter-field filter-field--toggle">
+              <span class="field-label" id="fav-toggle-label">仅看收藏</span>
+              <label class="fav-toggle" for="favorites-only">
+                <input
+                  type="checkbox"
+                  id="favorites-only"
+                  name="favoritesOnly"
+                  class="fav-toggle__input"
+                  aria-labelledby="fav-toggle-label"
+                >
+                <span class="fav-toggle__track" aria-hidden="true">
+                  <span class="fav-toggle__thumb"></span>
+                </span>
+                <span class="fav-toggle__state" id="favorites-only-state">关</span>
+              </label>
+            </div>
+
+            <div class="filter-field filter-field--actions">
+              <button type="button" id="reset-filters-btn" class="outline-btn">重置筛选</button>
+            </div>
+          </form>
+        </search>
+
+        <!-- 本地存储容错 / 系统状态通知横幅（默认隐藏） -->
+        <div id="storage-notice" class="status-banner status-banner--warning" role="status" aria-live="polite" hidden></div>
+
+        <!-- 数据加载中 / 失败与重试反馈区 -->
+        <div id="gallery-status" class="state-panel" role="status" aria-live="polite">
+          <p class="state-panel__title">展品目录已就绪</p>
+          <p class="state-panel__desc">将在下一步接入本地 <code>gallery-data.json</code> 动态加载与渲染逻辑。</p>
+        </div>
+
+        <!-- 无匹配结果空态（默认隐藏） -->
+        <div id="empty-result-panel" class="state-panel" role="status" aria-live="polite" hidden>
+          <p class="state-panel__title">没有找到符合当前筛选条件的作品</p>
+          <p class="state-panel__desc">你可以尝试更换关键词、切换类别，或一键恢复全部展品。</p>
+          <button type="button" id="empty-reset-btn" class="primary-btn">重置筛选条件</button>
+        </div>
+
+        <!-- 展品目录网格（CSS Grid，容器事件委托挂载点） -->
+        <div id="gallery-grid" class="gallery-grid" aria-label="摄影作品列表"></div>
+      </div>
+    </section>
+
+    <!-- 3. 本次观展清单区（原生 DOM createElement / append / closest / remove 专区） -->
+    <section class="plan-section" id="plan-section" aria-labelledby="plan-heading">
+      <div class="container">
+        <div class="plan-shell">
+          <div class="plan-header">
+            <div>
+              <p class="section-kicker">SESSION ITINERARY</p>
+              <!-- tabindex="-1" 用于移除最后一项后通过 JS 程序化接收键盘焦点 -->
+              <h2 id="plan-heading" class="section-title" tabindex="-1">本次观展清单</h2>
+              <p class="plan-subtitle">在任意作品的大图预览中点击“加入观展清单”，按加入顺序规划本次细赏路线（仅在本次页面浏览中保留）。</p>
+            </div>
+            <div class="plan-counter-box" aria-live="polite">
+              <span class="plan-counter-label">已加入</span>
+              <strong id="plan-count" class="plan-counter-value">0</strong>
+              <span class="plan-counter-unit">件</span>
+            </div>
+          </div>
+
+          <p id="plan-empty" class="plan-empty">
+            清单当前为空。打开上方任意展品的大图预览，点击“加入本次观展清单”即可开始编排顺序。
+          </p>
+
+          <!-- 原生 DOM 清单容器（列表项由 JS 使用 createElement + append 动态插入，closest + remove 删除） -->
+          <ol id="plan-list" class="plan-list" aria-label="本次观展清单列表" hidden></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>山海光影 · 校园风光人文摄影作品展 ｜ 大连海事大学《Web 前端设计》课程项目</p>
+      <p class="footer-meta">Vite + 原生 HTML5 / CSS3 / JavaScript ｜ 本地 JSON 与开源素材均已登记许可</p>
+    </div>
+  </footer>
+
+  <!-- 展品卡片 HTML <template> 模板（第 4 步由 JS 克隆并纯文本填充） -->
+  <template id="photo-card-template">
+    <article class="photo-card" data-photo-id="">
+      <div class="photo-card__media-wrap">
+        <button type="button" class="photo-card__preview-trigger" data-action="preview" aria-label="">
+          <img class="photo-card__img" src="" alt="" width="1200" height="900" loading="lazy" decoding="async">
+          <span class="photo-card__zoom-hint" aria-hidden="true">查看墙签大图</span>
+        </button>
+      </div>
+
+      <div class="photo-card__body">
+        <div class="photo-card__meta-row">
+          <span class="category-chip"></span>
+          <button type="button" class="fav-btn" data-action="toggle-favorite" aria-pressed="false">
+            <svg class="fav-btn__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+            </svg>
+            <span class="fav-btn__text">收藏</span>
+          </button>
+        </div>
+
+        <h3 class="photo-card__title"></h3>
+        <p class="photo-card__desc"></p>
+
+        <div class="photo-card__footer">
+          <span class="photo-card__location"></span>
+          <button type="button" class="text-action-btn" data-action="preview">预览详情 →</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <!-- 原生 <dialog> 大图预览对话框（遵循 Modern Web Guidance：不冗余写 role/aria-modal，配合 closedby="any"） -->
+  <dialog id="preview-dialog" class="preview-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="preview-dialog__inner">
+      <div class="preview-dialog__topbar">
+        <p class="preview-dialog__kicker" id="dialog-category-kicker">EXHIBITION PLATE</p>
+        <form method="dialog">
+          <button type="submit" id="dialog-close-btn" class="dialog-close-btn" aria-label="关闭作品预览" autofocus>
+            <span aria-hidden="true">✕</span>
+            <span>关闭</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="preview-dialog__layout">
+        <figure class="preview-dialog__stage">
+          <img id="dialog-img" alt="" width="1200" height="900">
+        </figure>
+
+        <!-- 借鉴 Framer Idris Vale 画廊墙签布局：细分隔线元数据 + 操作区 -->
+        <div class="preview-dialog__wall-label">
+          <h1 id="dialog-title" class="dialog-title">作品标题</h1>
+          <p id="dialog-description" class="dialog-description"></p>
+
+          <dl class="wall-meta">
+            <div class="wall-meta__row">
+              <dt>作品分类</dt>
+              <dd id="dialog-meta-category">—</dd>
+            </div>
+            <div class="wall-meta__row">
+              <dt>拍摄地点</dt>
+              <dd id="dialog-meta-location">—</dd>
+            </div>
+            <div class="wall-meta__row">
+              <dt>光影时段</dt>
+              <dd id="dialog-meta-time">—</dd>
+            </div>
+            <div class="wall-meta__row">
+              <dt>馆藏编号</dt>
+              <dd id="dialog-meta-id">—</dd>
+            </div>
+          </dl>
+
+          <div class="dialog-actions">
+            <button type="button" id="dialog-fav-btn" class="outline-btn dialog-fav-btn" aria-pressed="false">
+              <svg class="fav-btn__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+              </svg>
+              <span id="dialog-fav-text">收藏作品</span>
+            </button>
+
+            <button type="button" id="dialog-plan-btn" class="primary-btn">
+              加入本次观展清单
+            </button>
+          </div>
+
+          <p id="dialog-feedback" class="dialog-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+
+> campus-photo-exhibition@1.0.0 test:e2e
+> playwright test
+
+
+Running 6 tests using 1 worker
+
+  ✓  1 tests/exhibition.spec.js:9:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 1. 桌面端渲染、全部 8 幅展品图片加载与零控制台报错 (944ms)
+  ✓  2 tests/exhibition.spec.js:51:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 2. 关键词、类别与仅看收藏组合筛选及空态重置 (194ms)
+  ✓  3 tests/exhibition.spec.js:72:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 3. 键盘 Enter/Esc 预览焦点恢复、收藏状态双向同步与刷新保留 (321ms)
+  ✓  4 tests/exhibition.spec.js:102:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 4. 原生 DOM 观展清单：保序、防重、计数、删空焦点移至标题及刷新清空 (525ms)
+  ✓  5 tests/exhibition.spec.js:146:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 5. 异常流程兜底：localStorage 损坏、404 重试与非法 JSON 校验 (625ms)
+MOBILE_390_METRICS: {"scrollWidth":390,"innerWidth":390,"singleColumn":true,"domContentLoadedMs":9,"loadMs":24,"fcpMs":null}
+  ✓  6 tests/exhibition.spec.js:207:3 › 校园风光人文摄影作品展 · 全流程端到端回归测试 › 6. 390px 手机端响应式无横向溢出与页面性能指标采样 (435ms)
+
+  6 passed (3.6s)
